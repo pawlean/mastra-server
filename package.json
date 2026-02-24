@@ -1,0 +1,22 @@
+{
+  "name": "mastra-server",
+  "version": "1.0.0",
+  "description": "Mastra API server — deployed to Vercel serverless",
+  "type": "module",
+  "scripts": {
+    "dev": "mastra dev",
+    "build": "mastra build",
+    "deploy": "npm run build && vercel --prod --prebuilt --archive=tgz --scope paw-lean"
+  },
+  "dependencies": {
+    "@mastra/core": "latest",
+    "@mastra/deployer-vercel": "latest"
+  },
+  "devDependencies": {
+    "mastra": "latest",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
